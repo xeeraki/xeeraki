@@ -1,6 +1,3 @@
-### Hi there 👋
-
-
 ### Hi, I'm Adam 👋
 **Full-Stack & AI Engineer**: I build secure applications and bring AI to your data,
 without your data leaving your infrastructure.
